@@ -1,0 +1,62 @@
+# ── Python ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ── Environment / secrets ────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Databases & persistent stores ───────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# ── Uploads & generated output ──────────────────────────────────────────
+uploads/
+reports/
+*.pdf
+
+# ── Logs ────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── OS noise ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE / editor ────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Frontend (Next.js) ──────────────────────────────────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# ── Misc ────────────────────────────────────────────────────────────────
+*.pem
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
